@@ -1,0 +1,29 @@
+.main {
+    background-image: url(../imgs/063829138179f30e63e17502a64357ea.jpg);
+    background-position: center;
+    background-size: cover;
+}
+
+.big-check {
+    transform: scale(2.5);
+    margin-right: 15px;
+    -webkit-transform: scale(2.5);
+    -moz-transform: scale(2.5);
+    -ms-transform: scale(2.5);
+    -o-transform: scale(2.5);
+}
+
+.buttons button {
+    border: 0;
+    background-color: white;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+
+#remvebtn {
+    width: 30%;
+}
+
+.done {
+    text-decoration: line-through;
+    /* opacity: 0.6; */
+}
